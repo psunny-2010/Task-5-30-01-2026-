@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 (Nature Photograph Gallery)</title>
+    <style>
+        body {
+            font-family: sans-serif, Arial;
+            background: url(https://images.pexels.com/photos/248796/pexels-photo-248796.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 20px;
+        }
+          h1{
+            color: black;
+          }
+        #icon {
+            display: flex;
+            align-items: center;
+            color:black;
+        }
+
+        #icon > img {
+            height: 45px;
+            width: 45px;
+          
+        }
+
+        p {
+            color: rgb(0, 0, 0);
+            text-shadow: 1px 1px 2px black;
+        }
+        section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .image-row {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+            background: #e373731a;
+            border-radius: 15px;
+        }
+        .display {
+            width: 200px;
+        }
+
+        .display img {
+            height: 200px;
+            width: 200px;
+            object-fit: cover; 
+            border-radius: 10px;
+            border: 2px solid white;         
+        }
+
+        .display img:hover {
+           transition: transform 0.3ms ease;
+            transform: scale(1.05);
+        }
+
+        figcaption {
+            margin-top: 10px;
+            color: rgb(8, 8, 8);
+            font-size: 15px;
+            text-shadow: 1px 1px 2px black;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="icon">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJk7tqDUUldT9fid4uSzBTU7ndUmCYcHh0Bw&s" alt="Camera Icon">
+        <h1>Nature Photograph Gallery</h1>
+    </div>
+
+    <p>Nature photography is the art of capturing the natural world in its rawest form.</p>
+
+    <section>
+        <div class="image-row">
+            <div class="display">
+                <a href="tiger.html" target="_self"><img src="https://media.istockphoto.com/id/510269123/photo/sumatran-tiger-roaring.jpg?s=612x612&w=0&k=20&c=JSzKozqqyjofEupplzlosiDxJzWF_BTwpol2y5deEgc=" alt="Tiger"></a>
+                <figcaption><b>Just a big cat with a bigger attitude.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="lion.html"><img src="https://images.pexels.com/photos/6404786/pexels-photo-6404786.jpeg" alt="Lion"></a>
+                <figcaption><b>King of the Jungle.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="wolf.html"><img src="https://images.pexels.com/photos/25772359/pexels-photo-25772359.jpeg" alt="Wolf"></a>
+                <figcaption><b>The "Alpha" Energy</b></figcaption>
+            </div>
+        </div>
+
+        <div class="image-row">
+            <div class="display">
+                <a href="himalayas.html"><img src="https://images.pexels.com/photos/11538476/pexels-photo-11538476.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Himalayas"></a>
+                <figcaption><b>Himalayan Highs.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="GreenMountains.html"><img src="https://images.pexels.com/photos/30234046/pexels-photo-30234046.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Trentino"></a>
+                <figcaption><b>Green therapy.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="Volcanoes.html"><img src="https://images.pexels.com/photos/13337517/pexels-photo-13337517.jpeg?auto=compress&cs=tinysrgb&w=400" alt="volcanoes"></a>
+                <figcaption><b>Molten soul, mountain heart</b></figcaption>
+            </div>
+        </div>
+
+        <div class="image-row">
+            <div class="display">
+                <a href="swans.html"><img src="https://images.pexels.com/photos/17247748/pexels-photo-17247748.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Swans"></a>
+                <figcaption><b>Double the grace, double the love.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="parrot.html"><img src="https://images.pexels.com/photos/28381638/pexels-photo-28381638.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Parrot"></a>
+                <figcaption><b>Pretty bird, big attitude.</b></figcaption>
+            </div>
+            <div class="display">
+                <a href="eagle.html"><img src="https://images.pexels.com/photos/36846/bald-eagle-adler-bird-of-prey-raptor.jpg?auto=compress&cs=tinysrgb&w=400" alt="Eagle"></a>
+                <figcaption><b>Powerful & Majestic</b></figcaption>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy;2026 Nature Photography Portfilio | <a href="#">Contact</a></p>
+    </footer>
+</body>
+</html>
